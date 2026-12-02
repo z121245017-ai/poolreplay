@@ -1,0 +1,9 @@
+PoolReplay project software is distributed under the MIT License. See LICENSE.
+The bundled React, React DOM and Scheduler distributions share the upstream MIT license reproduced in LICENSES/React.txt. Offline package archives retain their package licenses.
+
+Data provided by CoinGecko — https://www.coingecko.com/
+On-chain data provided by GeckoTerminal — https://www.geckoterminal.com/
+Attribution guide — https://brand.coingecko.com/resources/attribution-guide
+
+The original API responses, observed market records and associated provider identifiers retain their respective rights and provider terms. The software license covers PoolReplay code. This frozen capture supports reproducible evaluation of the project. Review the provider's applicable terms for further redistribution.
+https://www.coingecko.com/en/api_terms

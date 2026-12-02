@@ -1,0 +1,114 @@
+{
+  "day-3oa7uWWztewyUR27yP6NPVpde1XNuyAgfTBxhxxqPVTx": {
+    "bytes": 17848,
+    "capturedUTC": "2026-12-02T05:50:56+00:00",
+    "file": "data/raw/day-3oa7uWWztewyUR27yP6NPVpde1XNuyAgfTBxhxxqPVTx.json",
+    "httpStatus": 200,
+    "sha256": "8d322808ec8557fc64492b7a758d37f2d5a27e7c0b2f66e875ea2737b415d601",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/3oa7uWWztewyUR27yP6NPVpde1XNuyAgfTBxhxxqPVTx/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "day-3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv": {
+    "bytes": 15727,
+    "capturedUTC": "2026-12-02T05:47:41+00:00",
+    "file": "data/raw/day-3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv.json",
+    "httpStatus": 200,
+    "sha256": "45c96b27ef1a6af52f40f89400efd54f580265122b71affd9caab41a8161c6ee",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "day-4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP": {
+    "bytes": 16855,
+    "capturedUTC": "2026-12-02T05:50:04+00:00",
+    "file": "data/raw/day-4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP.json",
+    "httpStatus": 200,
+    "sha256": "b4e25b650857865a01ac8ab87dde92ee08147624f5c81a95155b2524f07179de",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "day-5o4b3z5LETqM8EMspgp9WVpQt7CAx589hVrUFonTWywu": {
+    "bytes": 17886,
+    "capturedUTC": "2026-12-02T05:50:43+00:00",
+    "file": "data/raw/day-5o4b3z5LETqM8EMspgp9WVpQt7CAx589hVrUFonTWywu.json",
+    "httpStatus": 200,
+    "sha256": "84aa5f583ce787befb99864390211c81eb94474878b5dbd2a681833108cd6826",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5o4b3z5LETqM8EMspgp9WVpQt7CAx589hVrUFonTWywu/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "day-5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6": {
+    "bytes": 16055,
+    "capturedUTC": "2026-12-02T05:49:38+00:00",
+    "file": "data/raw/day-5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6.json",
+    "httpStatus": 200,
+    "sha256": "c8f2961d528cb52188fa1398dc5fc5fcba7a79e9098a4caf0a2a8686d77a23dd",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "day-C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg": {
+    "bytes": 16880,
+    "capturedUTC": "2026-12-02T05:50:17+00:00",
+    "file": "data/raw/day-C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg.json",
+    "httpStatus": 200,
+    "sha256": "44032e358a2a805118c888c4f894671981d72debe87d2daa34c0338bda862123",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "day-Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": {
+    "bytes": 15794,
+    "capturedUTC": "2026-12-02T05:47:31+00:00",
+    "file": "data/raw/day-Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE.json",
+    "httpStatus": 200,
+    "sha256": "0c5586440efbac4dff06fe1fb13875c3cd0f5ab52b020720b3709e1a10fa338c",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "day-DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9": {
+    "bytes": 17862,
+    "capturedUTC": "2026-12-02T05:50:30+00:00",
+    "file": "data/raw/day-DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9.json",
+    "httpStatus": 200,
+    "sha256": "c6a26e4695d6e9dab400f165c2320bad091891651b1226d839dd050cd00321b0",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "day-HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL": {
+    "bytes": 16875,
+    "capturedUTC": "2026-12-02T05:49:51+00:00",
+    "file": "data/raw/day-HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL.json",
+    "httpStatus": 200,
+    "sha256": "39f39e68b76075bdc9e8ec9f0e6e6e49c8606d08b8ed17f3e016e1b3775869e6",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL/ohlcv/day?limit=150&before_timestamp=1796169599&currency=usd&token=base&include_empty_intervals=false"
+  },
+  "discovery-jup": {
+    "bytes": 32419,
+    "capturedUTC": "2026-12-02T05:46:04+00:00",
+    "file": "data/raw/discovery-jup.json",
+    "httpStatus": 200,
+    "sha256": "4b87bbf12472bb5d3527700bec8aafb0ae5b7bd31ec37ff4d2c05bc0ad420c38",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?page=1"
+  },
+  "discovery-sol": {
+    "bytes": 31618,
+    "capturedUTC": "2026-12-02T05:45:21+00:00",
+    "file": "data/raw/discovery-sol.json",
+    "httpStatus": 200,
+    "sha256": "147419df3498190ba7854b9b3fd38577e1d7fa7c1e10a098eca1875ba5f08df2",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=1"
+  },
+  "pool-3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv": {
+    "bytes": 1741,
+    "capturedUTC": "2026-12-02T05:47:36+00:00",
+    "file": "data/raw/pool-3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv.json",
+    "httpStatus": 200,
+    "sha256": "742d1fafaf73faf6f7b48a99aee6b8291c6442865f6c2eb68984d473a2442834",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv"
+  },
+  "pool-Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE": {
+    "bytes": 1743,
+    "capturedUTC": "2026-12-02T05:47:26+00:00",
+    "file": "data/raw/pool-Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE.json",
+    "httpStatus": 200,
+    "sha256": "50291cdbfe10cbdc4a6efa925ddf34d06a33955eee97bdc73a0ed20442fccc81",
+    "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE"
+  },
+  "search-LIBRA": {
+    "bytes": 29970,
+    "capturedUTC": "2026-12-02T05:46:07+00:00",
+    "file": "data/raw/search-LIBRA.json",
+    "httpStatus": 200,
+    "sha256": "6b98b0e475e2af51c3089e1a56b07cfb0ae2919c13298ad301f8669f3f63cb07",
+    "url": "https://api.geckoterminal.com/api/v2/search/pools?query=LIBRA&network=solana&page=1"
+  }
+}

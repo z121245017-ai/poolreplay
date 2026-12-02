@@ -1,0 +1,35 @@
+{
+  "engine": "Independent Python standard library; matched CSV and fills against original observations",
+  "rows": {
+    "parameters": 1,
+    "lpParameters": 1,
+    "lpIssues": 0,
+    "summary": 2,
+    "orders": 187,
+    "equity": 300,
+    "candles": 1278,
+    "pools": 9,
+    "sources": 18,
+    "terminalMarks": 15,
+    "lp": 3,
+    "comparison": 1
+  },
+  "typedFields": 23810,
+  "rawCandles": 1278,
+  "cohorts": {
+    "all": {
+      "bars": 150,
+      "blocked": 55,
+      "closedCycles": 6
+    },
+    "survivors": {
+      "bars": 150,
+      "blocked": 0,
+      "closedCycles": 6
+    }
+  },
+  "maxAbsoluteNumericDelta": 3.637978807091713e-12,
+  "gapPP": 0.4787288914637644,
+  "attribution": "Data provided by CoinGecko",
+  "attributionUrl": "https://www.coingecko.com/"
+}

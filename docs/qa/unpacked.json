@@ -1,0 +1,57 @@
+{
+  "checkedUTC": "2026-12-02T06:48:51+00:00",
+  "productSHA256": "e1e6344ba63b5134220ab5c1b75d7333dd9acd50b4f9a140726b681ddb4ed2ce",
+  "node": "v24.14.1",
+  "npm": "11.11.0",
+  "vitest": "4.1.12",
+  "tinypoolPackages": 0,
+  "offlineInstall": true,
+  "passedTests": 58,
+  "offlineBuildByteIdentical": true,
+  "offlineHtmlSHA256": "7b316e3f95daea8dec7d16ced80fae18fcf694d7f92e66e850d9f2d14f2a5da0",
+  "allBuiltAssetsByteIdentical": true,
+  "replayOracleScenarios": 18,
+  "lpOracleScenarios": 10,
+  "captureReceiptTests": true,
+  "rawSnapshotReconstructed": true,
+  "defaultStatementsByteIdentical": true,
+  "typedFields": 23810,
+  "audits": {
+    "all": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 4,
+        "dev": 78,
+        "optional": 29,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 81
+      }
+    },
+    "production": {
+      "vulnerabilities": {
+        "info": 0,
+        "low": 0,
+        "moderate": 0,
+        "high": 0,
+        "critical": 0,
+        "total": 0
+      },
+      "dependencies": {
+        "prod": 4,
+        "dev": 78,
+        "optional": 29,
+        "peer": 0,
+        "peerOptional": 0,
+        "total": 81
+      }
+    }
+  }
+}

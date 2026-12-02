@@ -1,0 +1,18 @@
+{
+  "utc": "2026-12-02T06:41:51.197Z",
+  "browser": "158.0.8127.37",
+  "mode": "keyless/hour; closed bars",
+  "success": true,
+  "status": "Loaded 100 observed candles.",
+  "sourceLabel": "Live GeckoTerminal",
+  "responses": [
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "status": 200
+    },
+    {
+      "url": "https://api.geckoterminal.com/api/v2/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE/ohlcv/hour?limit=100&currency=usd&token=base&before_timestamp=1796191199&include_empty_intervals=false",
+      "status": 200
+    }
+  ]
+}

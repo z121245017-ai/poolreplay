@@ -1,0 +1,315 @@
+{
+  "browser": "158.0.8127.37",
+  "testedUTC": "2026-12-02T06:45:00.980Z",
+  "source": "file:// single HTML; Chromium offline emulation",
+  "viewports": [
+    {
+      "width": 1440,
+      "height": 900,
+      "externalRequests": 0,
+      "errors": [],
+      "checks": [
+        {
+          "name": "Replay / dark",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Drawdown curve",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Blocked order details",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Verified missing bars / nine addresses",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Replay / light",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP / full range",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP / concentrated / JUP",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP valid input and export restored",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Pool addresses / evidence",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Live settings, offline",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        }
+      ]
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "externalRequests": 0,
+      "errors": [],
+      "checks": [
+        {
+          "name": "Replay / dark",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Drawdown curve",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Blocked order details",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Verified missing bars / nine addresses",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Replay / light",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP / full range",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP / concentrated / JUP",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP valid input and export restored",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Pool addresses / evidence",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Live settings, offline",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "externalRequests": 0,
+      "errors": [],
+      "checks": [
+        {
+          "name": "Replay / dark",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Drawdown curve",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Blocked order details",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Verified missing bars / nine addresses",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Replay / light",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP / full range",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP / concentrated / JUP",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP valid input and export restored",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Pool addresses / evidence",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Live settings, offline",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "externalRequests": 0,
+      "errors": [],
+      "checks": [
+        {
+          "name": "Replay / dark",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Drawdown curve",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Blocked order details",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Verified missing bars / nine addresses",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Replay / light",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP / full range",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP / concentrated / JUP",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "LP valid input and export restored",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Pool addresses / evidence",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        },
+        {
+          "name": "Live settings, offline",
+          "overflow": 0,
+          "root": true,
+          "attribution": true
+        }
+      ]
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "docs/screenshots/01-cohort-replay.png",
+      "width": 1440,
+      "height": 894,
+      "visibleTextCutAtBottom": 0,
+      "pixelWidth": 2880,
+      "pixelHeight": 1788
+    },
+    {
+      "file": "docs/screenshots/04-blocked-order.png",
+      "pixelWidth": 2560,
+      "pixelHeight": 1442,
+      "visibleTextCutAtBottom": 0
+    },
+    {
+      "file": "docs/screenshots/02-lp-comparison.png",
+      "width": 1440,
+      "height": 1108,
+      "visibleTextCutAtBottom": 0,
+      "pixelWidth": 2880,
+      "pixelHeight": 2216
+    },
+    {
+      "file": "docs/screenshots/03-pool-evidence.png",
+      "width": 1440,
+      "height": 1309,
+      "visibleTextCutAtBottom": 0,
+      "pixelWidth": 2880,
+      "pixelHeight": 2618
+    }
+  ],
+  "delayedRequest": {
+    "transport": "intercepted in a separate Chromium context",
+    "preservedAppliedWindow": true
+  }
+}

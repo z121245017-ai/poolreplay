@@ -1,0 +1,75 @@
+{
+  "utc": "2026-12-02T06:43:22.071Z",
+  "codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "fps": "24/1",
+  "frames": 2136,
+  "seconds": 89,
+  "uiRows": [
+    0,
+    959
+  ],
+  "subtitleRows": [
+    960,
+    1079
+  ],
+  "source": "continuous Chromium recording; separately rasterized caption surface; vertical stack",
+  "timedCaptions": [
+    {
+      "seconds": 12,
+      "caption": "Nine real Solana pools. One strategy. What changes when distressed pools disappear?"
+    },
+    {
+      "seconds": 11,
+      "caption": "Both cohorts use the same costs. Filtering the universe changes return and drawdown."
+    },
+    {
+      "seconds": 12,
+      "caption": "Thin liquidity blocks the order. An unfilled intent creates zero units, fees and slippage."
+    },
+    {
+      "seconds": 11,
+      "caption": "Change the rule or order budget. Both cohorts replay with the same assumptions."
+    },
+    {
+      "seconds": 12,
+      "caption": "The same SOL / USDC mints trade on three venues. Compare estimated fees against holding."
+    },
+    {
+      "seconds": 11,
+      "caption": "A narrower range changes inventory and fee share. Outside-range closes earn zero modeled fees."
+    },
+    {
+      "seconds": 11,
+      "caption": "Audit each address, observation window, source URL and response hash in the pool ledger."
+    },
+    {
+      "seconds": 9,
+      "caption": "Replay offline or load a live Solana address. Data provided by CoinGecko and GeckoTerminal."
+    }
+  ],
+  "samples": [
+    {
+      "time": 8,
+      "frame": "docs/qa/video-frame-8s.png",
+      "uiSSIM": 0.993645,
+      "subtitleSSIM": 0.996709,
+      "caption": "Nine real Solana pools. One strategy. What changes when distressed pools disappear?"
+    },
+    {
+      "time": 41,
+      "frame": "docs/qa/video-frame-41s.png",
+      "uiSSIM": 0.99366,
+      "subtitleSSIM": 0.997117,
+      "caption": "Change the rule or order budget. Both cohorts replay with the same assumptions."
+    },
+    {
+      "time": 64,
+      "frame": "docs/qa/video-frame-64s.png",
+      "uiSSIM": 0.991262,
+      "subtitleSSIM": 0.996546,
+      "caption": "A narrower range changes inventory and fee share. Outside-range closes earn zero modeled fees."
+    }
+  ]
+}

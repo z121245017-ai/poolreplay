@@ -1,0 +1,13 @@
+{
+  "checkedUTC": "2026-12-02T06:48:44+00:00",
+  "productSHA256": "e1e6344ba63b5134220ab5c1b75d7333dd9acd50b4f9a140726b681ddb4ed2ce",
+  "gitleaksFindings": 0,
+  "archiveTraversalDepth": 2,
+  "originalTextFilesChecked": 141,
+  "privateHomePathMatches": 0,
+  "coinGeckoKeyMatches": 0,
+  "privateKeyMaterialMatches": 0,
+  "realEnvFiles": 0,
+  "offlineNpmTarballsMatchedToLockIntegrity": 55,
+  "scope": "Extracted package, original responses, statements, bundled HTML, sources and local npm cache. Public Solana addresses are pool/token identifiers."
+}

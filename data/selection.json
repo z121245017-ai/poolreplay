@@ -1,0 +1,45 @@
+{
+  "network": "solana",
+  "days": 150,
+  "start": 1783209600,
+  "endExclusive": 1796169600,
+  "selection": "Purposive stress sample. Wrapped SOL and Jupiter mint pool listings for liquid anchors and multi-venue comparisons; address-identified thin pools discovered by token name. No inference to all Solana DEXs.",
+  "pools": [
+    {
+      "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "metadata": "discovery-sol"
+    },
+    {
+      "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "metadata": "discovery-sol"
+    },
+    {
+      "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+      "metadata": "discovery-sol"
+    },
+    {
+      "address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+      "metadata": "discovery-jup"
+    },
+    {
+      "address": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+      "metadata": "discovery-jup"
+    },
+    {
+      "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+      "metadata": "discovery-jup"
+    },
+    {
+      "address": "DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9",
+      "metadata": "search-LIBRA"
+    },
+    {
+      "address": "5o4b3z5LETqM8EMspgp9WVpQt7CAx589hVrUFonTWywu",
+      "metadata": "search-LIBRA"
+    },
+    {
+      "address": "3oa7uWWztewyUR27yP6NPVpde1XNuyAgfTBxhxxqPVTx",
+      "metadata": "search-LIBRA"
+    }
+  ]
+}

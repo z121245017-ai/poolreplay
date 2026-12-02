@@ -1,0 +1,196 @@
+{
+  "arithmetic": "45-digit Decimal reconstruction from frozen price and volume; no imported engine or exported signals",
+  "replayScenarios": [
+    {
+      "fromDay": "2026-07-05",
+      "through": "2026-12-01",
+      "strategy": "dca",
+      "impact": "xyk",
+      "intents": {
+        "all": 121,
+        "survivors": 66
+      }
+    },
+    {
+      "fromDay": "2026-07-05",
+      "through": "2026-12-01",
+      "strategy": "dca",
+      "impact": "linear",
+      "intents": {
+        "all": 121,
+        "survivors": 66
+      }
+    },
+    {
+      "fromDay": "2026-07-05",
+      "through": "2026-12-01",
+      "strategy": "momentum",
+      "impact": "xyk",
+      "intents": {
+        "all": 211,
+        "survivors": 138
+      }
+    },
+    {
+      "fromDay": "2026-07-05",
+      "through": "2026-12-01",
+      "strategy": "momentum",
+      "impact": "linear",
+      "intents": {
+        "all": 211,
+        "survivors": 138
+      }
+    },
+    {
+      "fromDay": "2026-07-05",
+      "through": "2026-12-01",
+      "strategy": "reversion",
+      "impact": "xyk",
+      "intents": {
+        "all": 218,
+        "survivors": 96
+      }
+    },
+    {
+      "fromDay": "2026-07-05",
+      "through": "2026-12-01",
+      "strategy": "reversion",
+      "impact": "linear",
+      "intents": {
+        "all": 218,
+        "survivors": 96
+      }
+    },
+    {
+      "fromDay": "2026-10-12",
+      "through": "2026-10-16",
+      "strategy": "dca",
+      "impact": "xyk",
+      "intents": {
+        "all": 14,
+        "survivors": 12
+      }
+    },
+    {
+      "fromDay": "2026-10-12",
+      "through": "2026-10-16",
+      "strategy": "dca",
+      "impact": "linear",
+      "intents": {
+        "all": 14,
+        "survivors": 12
+      }
+    },
+    {
+      "fromDay": "2026-10-12",
+      "through": "2026-10-16",
+      "strategy": "momentum",
+      "impact": "xyk",
+      "intents": {
+        "all": 0,
+        "survivors": 0
+      }
+    },
+    {
+      "fromDay": "2026-10-12",
+      "through": "2026-10-16",
+      "strategy": "momentum",
+      "impact": "linear",
+      "intents": {
+        "all": 0,
+        "survivors": 0
+      }
+    },
+    {
+      "fromDay": "2026-10-12",
+      "through": "2026-10-16",
+      "strategy": "reversion",
+      "impact": "xyk",
+      "intents": {
+        "all": 0,
+        "survivors": 0
+      }
+    },
+    {
+      "fromDay": "2026-10-12",
+      "through": "2026-10-16",
+      "strategy": "reversion",
+      "impact": "linear",
+      "intents": {
+        "all": 0,
+        "survivors": 0
+      }
+    },
+    {
+      "fromDay": "2026-10-16",
+      "through": "2026-10-17",
+      "strategy": "dca",
+      "impact": "xyk",
+      "intents": {
+        "all": 14,
+        "survivors": 12
+      }
+    },
+    {
+      "fromDay": "2026-10-16",
+      "through": "2026-10-17",
+      "strategy": "dca",
+      "impact": "linear",
+      "intents": {
+        "all": 14,
+        "survivors": 12
+      }
+    },
+    {
+      "fromDay": "2026-10-16",
+      "through": "2026-10-17",
+      "strategy": "momentum",
+      "impact": "xyk",
+      "intents": {
+        "all": 0,
+        "survivors": 0
+      }
+    },
+    {
+      "fromDay": "2026-10-16",
+      "through": "2026-10-17",
+      "strategy": "momentum",
+      "impact": "linear",
+      "intents": {
+        "all": 0,
+        "survivors": 0
+      }
+    },
+    {
+      "fromDay": "2026-10-16",
+      "through": "2026-10-17",
+      "strategy": "reversion",
+      "impact": "xyk",
+      "intents": {
+        "all": 0,
+        "survivors": 0
+      }
+    },
+    {
+      "fromDay": "2026-10-16",
+      "through": "2026-10-17",
+      "strategy": "reversion",
+      "impact": "linear",
+      "intents": {
+        "all": 0,
+        "survivors": 0
+      }
+    }
+  ],
+  "lpVenueScenarios": 10,
+  "maxDiscrepancies": {
+    "orderValues": 5.958356036314235e-13,
+    "equityUsd": 2.933433286232885e-12,
+    "cohortMetrics": 1.06e-13,
+    "gapPP": 1.5695089623914327e-14,
+    "lpRelativeOrAbsolute": 2.5600336952247058e-12
+  },
+  "metricTolerance": "1e-8; order values, NAV and gap checked in absolute units; cohort and LP ratios use absolute or relative error",
+  "attribution": "Data provided by CoinGecko",
+  "attributionUrl": "https://www.coingecko.com/"
+}
