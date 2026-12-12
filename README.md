@@ -24,13 +24,13 @@ The full cohort keeps every selected address through the common end date. The co
 
 ## Setup
 
-Open `dist/offline.html` directly in a modern Chromium browser. The data, React runtime, styles and chart ship in that one file. All four workspace pages work from disk. The live reader starts when you press **Load live pool**.
+Open `dist/offline.html` directly in a modern Chromium browser. The data, React runtime, styles and chart ship in that one file. All four workspace pages work from disk. From disk, **Live data** requires **Allow live requests on this tab** before **Load live pool** can contact a provider. The hosted reader remains opt-in through **Load live pool**.
+
+Choose **Thin depth**, **Breakout** or **Data gap** for a one-click stress replay. **Pin current** keeps the current parameters as a reference on the same dates. Adjust the budget or fee, then press **Apply assumptions**. **Validation report** exports JSON, Markdown and CSV checks independently of the original **Export statements** menu. See the [sample report](artifacts/reports/thin-depth.md) and [offline browser receipt](artifacts/offline-qa.json).
 
 For the source workflow use Node 24 and npm. Python 3.9+ verifies original response bytes. The release ZIP includes a dependency cache tested on macOS arm64 with Node 24.14.1. On other platforms npm can obtain native tooling with a normal online install.
 
 ```sh
-# Optional on the delivery Mac
-export PATH="$HOME/.local/share/today-node/bin:$PATH"
 # Run inside the extracted release
 shasum -a 256 -c SHA256SUMS
 npm ci --offline --cache ./vendor/npm-cache --no-audit --no-fund
@@ -99,7 +99,7 @@ Full-range share is `capital/(captured TVL+capital)`. A range scales capital by 
 | `/networks/solana/pools/{address}/ohlcv/{frame}` | USD candles, actual volume, closed-bar signals and LP valuation |
 | `/networks/solana/pools/{address}/trades` | Optional inspection of recent swaps, including time, direction and USD value |
 
-Public base is `https://api.geckoterminal.com/api/v2`. Enter a complimentary Analyst key in **Live data** to select `https://pro-api.coingecko.com/api/v3/onchain` via the `x-cg-pro-api-key` header. The key stays in local browser storage until cleared. The reader supports day, hour, minute and keyed second bars, paging older history with an exclusive cursor. Provider coverage and plan determine depth. A 429, 500, timeout or invalid response restores the labeled frozen cohort. A successful empty OHLCV response keeps the queried address on its original clock with a cash-only outcome. Leaving Live data cancels the outstanding read. A keyed request has an eight-page limit and rejects incomplete coverage. [Pool history reference](https://docs.coingecko.com/reference/pool-ohlcv-contract-address) · [Pool metadata reference](https://docs.coingecko.com/reference/pool-address) · [Environment placeholder](.env.example)
+Public base is `https://api.geckoterminal.com/api/v2`. Enter a complimentary Analyst key in **Live data** to select `https://pro-api.coingecko.com/api/v3/onchain` via the `x-cg-pro-api-key` header. The key stays in local browser storage until cleared. The reader supports day, hour, minute and keyed second bars, paging older history with an exclusive cursor. Provider coverage and plan determine depth. HTTP 429 and 503 can trigger one retry within the original timeout, honoring Retry-After. Exhausted retries, HTTP 500, timeouts and invalid responses restore the labeled frozen cohort. A successful empty OHLCV response keeps the queried address on its original clock with a cash-only outcome. Leaving Live data cancels the outstanding read. A keyed request has an eight-page limit and rejects incomplete coverage. [Pool history reference](https://docs.coingecko.com/reference/pool-ohlcv-contract-address) · [Pool metadata reference](https://docs.coingecko.com/reference/pool-address) · [Environment placeholder](.env.example)
 
 [data/requests.json](data/requests.json) records URLs, byte counts, capture times in UTC and SHA-256 for original bodies in [data/raw](data/raw). [The snapshot](data/solana_pools_snapshot_20261202.json) binds each address and both mints to its exact metadata and OHLCV receipts. `npm run verify:data` reconstructs it byte for byte. `scripts/collect.py` preserves captured bodies on repeat runs. The freeze ends before December 2 UTC and drops out-of-window observations.
 
@@ -127,4 +127,4 @@ Each image is a direct Chromium capture from the local product. Source credit fo
 
 [Review findings and verified counterexamples](docs/qa/DEEP_REVIEW.md) · [Independent price-to-order reconstruction](docs/qa/review-math.json) · [Mathematical reconciliation](docs/qa/reconciliation.json) · [Four Chromium viewports and screenshot bounds](docs/qa/chromium.json) · [Keyless browser live receipt](docs/qa/live-public.json) · [Video geometry and three frame comparisons](docs/qa/video.json) · [Unpacked release checks](docs/qa/unpacked.json) · [Privacy and credential scan](docs/qa/privacy.json).
 
-For an optional browser rerun, use `npm run qa:browser` with Chromium installed (`CHROME_PATH` can point to the executable). `node scripts/live-smoke.mjs` explicitly opts into two public reads. Video regeneration requires FFmpeg, ffprobe and the Playwright recording binary. Use `PLAYWRIGHT_BROWSERS_PATH=.work/pw-cache node node_modules/playwright-core/cli.js install ffmpeg` and then `PLAYWRIGHT_BROWSERS_PATH=.work/pw-cache node scripts/video.mjs`. The source ZIP and portable HTML support the frozen evaluation independently of those optional tools.
+Use `npm run check` for static checks and `npm run qa:offline` for the two offline viewports, sample downloads and screenshots in [artifacts](artifacts). For an optional browser rerun, use `npm run qa:browser` with Chromium installed (`CHROME_PATH` can point to the executable). `node scripts/live-smoke.mjs` explicitly opts into two public reads. Video regeneration requires FFmpeg, ffprobe and the Playwright recording binary. Use `PLAYWRIGHT_BROWSERS_PATH=.work/pw-cache node node_modules/playwright-core/cli.js install ffmpeg` and then `PLAYWRIGHT_BROWSERS_PATH=.work/pw-cache node scripts/video.mjs`. The source ZIP and portable HTML support the frozen evaluation independently of those optional tools.

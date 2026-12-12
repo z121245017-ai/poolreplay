@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import { mkdirSync,writeFileSync,readFileSync } from 'node:fs';
 import { launch,offline } from './chromium.mjs';
-const dir='docs/qa', images='docs/screenshots';
+const root=process.env.QA_OUTPUT||'docs';
+const screenRef=root==='docs'?'docs/screenshots':'screenshots';
+const dir=root+'/qa', images=root+'/screenshots';
 mkdirSync(dir,{recursive:true});mkdirSync(images,{recursive:true});
 const browser=await launch(), sizes=[[1440,900],[768,900],[390,844],[320,740]],rows=[];
 const receipt={browser:browser.version(),testedUTC:new Date().toISOString(),source:'file:// single HTML; Chromium offline emulation',viewports:rows,screenshots:[]};
@@ -26,7 +28,7 @@ async function snap(page,id,policy='full',preferred=850) {
   await page.screenshot({path:images+'/'+id+'.png',fullPage:true,clip:{x:0,y:0,width:bound.width,height:bound.height}});
   const image=readFileSync(images+'/'+id+'.png'),pixelWidth=image.readUInt32BE(16),pixelHeight=image.readUInt32BE(20);
   const scale=await page.evaluate(()=>devicePixelRatio);assert.equal(pixelWidth,bound.width*scale);assert.equal(pixelHeight,bound.height*scale);
-  receipt.screenshots.push({file:'docs/screenshots/'+id+'.png',...bound,pixelWidth,pixelHeight});
+  receipt.screenshots.push({file:screenRef+'/'+id+'.png',...bound,pixelWidth,pixelHeight});
 }
 try{
   for(const [width,height] of sizes){
@@ -50,7 +52,7 @@ try{
     if(width===1440){await page.locator('.order').first().screenshot({path:images+'/04-blocked-order.png'});const b=await page.locator('.order').first().boundingBox();
       const cut=await page.locator('.order').first().evaluate(el=>{const bottom=el.getBoundingClientRect().bottom;return [...el.querySelectorAll('dt,dd,summary')].filter(n=>n.getBoundingClientRect().bottom>bottom).length;});
       const image=readFileSync(images+'/04-blocked-order.png');const pixelWidth=image.readUInt32BE(16),pixelHeight=image.readUInt32BE(20);
-      assert(Math.abs(pixelHeight-b.height*2)<=3 && Math.abs(pixelWidth-b.width*2)<=3);assert.equal(cut,0);receipt.screenshots.push({file:images+'/04-blocked-order.png',pixelWidth,pixelHeight,visibleTextCutAtBottom:cut});}
+      assert(Math.abs(pixelHeight-b.height*2)<=3 && Math.abs(pixelWidth-b.width*2)<=3);assert.equal(cut,0);receipt.screenshots.push({file:screenRef+'/04-blocked-order.png',pixelWidth,pixelHeight,visibleTextCutAtBottom:cut});}
     await page.getByLabel('Strategy',{exact:true}).selectOption('momentum');await page.getByRole('button',{name:'Apply assumptions'}).click();await page.locator('.page-title p').filter({hasText:'Momentum breakout'}).waitFor();
     await page.getByLabel('Strategy',{exact:true}).selectOption('reversion');await page.getByRole('button',{name:'Apply assumptions'}).click();await page.locator('.page-title p').filter({hasText:'Mean reversion'}).waitFor();
     await page.locator('.control summary').filter({hasText:'Replay window'}).click();
@@ -95,6 +97,7 @@ try{
   let reached,release,settled;const intercepted=new Promise(resolve=>{reached=resolve;}),gate=new Promise(resolve=>{release=resolve;}),routed=new Promise(resolve=>{settled=resolve;});
   await rp.route('https://api.geckoterminal.com/**',async route=>{reached();await gate;try{await route.fulfill({status:500,body:'delayed upstream failure'});}catch{/* Request already aborted by navigation. */}finally{settled();}});
   await rp.goto(offline);await rp.getByRole('button',{name:'Live data',exact:true}).click();
+  await rp.getByLabel('Allow live requests on this tab').check();
   await rp.getByRole('button',{name:'Load live pool'}).click();await intercepted;
   assert(await rp.getByLabel('Solana pool address').isDisabled());
   await rp.getByRole('button',{name:'Replay',exact:true}).click();

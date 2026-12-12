@@ -1,6 +1,6 @@
 import { baseLamports, SOL, USDC, credit, creditUrl, risk, terminalUrl, utc } from './types.ts';
 import type { Dataset, Params, Scalar } from './types.ts';
-import type { Replay } from './backtest.ts';
+import { equityIndex, type Replay } from './backtest.ts';
 import type { LPParams, lpCompare } from './lp.ts';
 export type Row=Record<string,Scalar>;
 type Table=Record<string,Row[]>;
@@ -30,7 +30,7 @@ export function statements(ds:Dataset,p:Params,result:Replay,lp:LPParams,planner
     const {curve,orders,marks,...metrics}=set;
     rows.summary.push({cohort,...metrics,...base});
     rows.orders.push(...orders.map(o=>({cohort,...o,utc:utc(o.time),...base})));
-    rows.equity.push(...curve.map(b=>({cohort,...b,utc:utc(b.time),index100:100*b.equity/set.capital,...base})));
+    rows.equity.push(...curve.map(b=>({cohort,...b,utc:utc(b.time),index100:equityIndex(b.equity,set.capital),...base})));
     rows.terminalMarks.push(...marks.map(b=>({cohort,...b,...base})));
   }
   for (const pool of ds.pools) {

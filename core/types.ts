@@ -31,7 +31,7 @@ export function finite(value: number, name: string, min = 0, max = Infinity) {
   return value;
 }
 export function checkParams(p: Params) {
-  if (!Object.hasOwn(strategyNames,p.strategy) || !['xyk','linear'].includes(p.impactModel)) throw new Error('Unknown strategy or impact model');
+  if (typeof p.strategy!=='string' || !Object.hasOwn(strategyNames,p.strategy) || !['xyk','linear'].includes(p.impactModel)) throw new Error('Unknown strategy or impact model');
   finite(p.sleeveUsd,'sleeve capital',0.01,1e9); finite(p.positionUsd,'order size',0.01,p.sleeveUsd);
   finite(p.feeBps,'fee bps',0,1000); finite(p.depthFactor,'depth factor',0.000001,1000);
   finite(p.maxReservePct,'reserve limit',0.000001,50); finite(p.stopPct,'stop',0,100);
@@ -43,7 +43,7 @@ export function validateBars(bars: Bar[], minimum=2) {
   if (!Array.isArray(bars) || bars.length < minimum) throw new Error('At least two observed candles required');
   let previous = -1;
   for (const bar of bars) {
-    if (!Array.isArray(bar) || bar.length !== 6 || bar.some(v=>typeof v !== 'number' || !Number.isFinite(v))) throw new Error('Invalid OHLCV');
+    if (!Array.isArray(bar) || bar.length !== 6 || !Array.from(bar).every(Number.isFinite)) throw new Error('Invalid OHLCV');
     const [t,o,h,l,c,v] = bar;
     if (!Number.isSafeInteger(t) || t<=previous) throw new Error('Non-monotonic candle timestamps');
     if (l<0 || o<0 || c<0 || h<Math.max(o,c) || l>Math.min(o,c) || v<0) throw new Error('Invalid OHLCV bounds');
@@ -51,10 +51,16 @@ export function validateBars(bars: Bar[], minimum=2) {
   }
 }
 export function validateDataset(ds: Dataset) {
-  if (!ds.pools.length) throw new Error('Empty universe');
+  if (!Array.isArray(ds?.pools) || !ds.pools.length) throw new Error('Empty universe');
   if (![ds.start,ds.endExclusive,ds.intervalSeconds].every(Number.isSafeInteger) || ds.intervalSeconds<=0 ||
-      ds.start<0 || ds.endExclusive<=ds.start || (ds.endExclusive-ds.start)%ds.intervalSeconds ||
+      ds.start<0 || ds.endExclusive>8.64e12 || ds.endExclusive<=ds.start || (ds.endExclusive-ds.start)%ds.intervalSeconds ||
       (ds.endExclusive-ds.start)/ds.intervalSeconds<2 || (ds.endExclusive-ds.start)/ds.intervalSeconds>10000) throw new Error('Invalid replay calendar');
+  for (const pool of ds.pools) {
+    if (typeof pool?.address!=='string' || !pool.address.trim() || !Array.isArray(pool.candles) ||
+        !Array.isArray(pool.sources) || pool.sources.some(s=>typeof s?.url!=='string' ||
+          typeof s.sha256!=='string' || !Number.isFinite(Date.parse(s.capturedUTC))))
+      throw new Error('Invalid pool or source');
+  }
   if (new Set(ds.pools.map(p=>p.address)).size!==ds.pools.length) throw new Error('Duplicate pool');
   for (const p of ds.pools) {
     const w=p.historyWindow;

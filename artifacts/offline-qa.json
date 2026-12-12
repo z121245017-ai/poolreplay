@@ -1,0 +1,428 @@
+{
+  "browser": "147.0.7727.15",
+  "mode": "offline, local single HTML, empty key",
+  "offlineSHA256": "077d980e69289a424937ea9ea5ee4a3eefdbebe8cef46ac01ad0479525bd99ac",
+  "snapshotSHA256": "a5e236d08303c6aacf406a31dd6d5b45596d917137164dd54322a49d7dcf0928",
+  "viewports": [
+    {
+      "width": 1280,
+      "height": 800,
+      "scenario": "Thin depth",
+      "file": "artifacts/screenshots/replay-1280x800.png",
+      "sha256": "601dd78c08a4001eba9762aba946558571533ba735a5b37c216d83eb4d95a06d",
+      "externalRequests": 0,
+      "blockedRoutes": 0,
+      "consoleWarnings": 0,
+      "errors": 0,
+      "checks": [
+        {
+          "name": "Capture · Thin depth",
+          "elements": 318,
+          "fragments": 208,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Base case",
+          "elements": 320,
+          "fragments": 209,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Report · Base case",
+          "elements": 411,
+          "fragments": 244,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Breakout",
+          "elements": 318,
+          "fragments": 208,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Report · Breakout",
+          "elements": 409,
+          "fragments": 243,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Thin depth",
+          "elements": 318,
+          "fragments": 208,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Report · Thin depth",
+          "elements": 409,
+          "fragments": 243,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Data gap",
+          "elements": 320,
+          "fragments": 210,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Report · Data gap",
+          "elements": 411,
+          "fragments": 245,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Pending parameters",
+          "elements": 322,
+          "fragments": 212,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Pinned reference and applied changes",
+          "elements": 320,
+          "fragments": 210,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Statement menu · json",
+          "elements": 323,
+          "fragments": 211,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Statement menu · csv",
+          "elements": 323,
+          "fragments": 211,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Maximum order budget",
+          "elements": 309,
+          "fragments": 207,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Drawdown inspection",
+          "elements": 322,
+          "fragments": 209,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Expanded controls",
+          "elements": 352,
+          "fragments": 221,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Rejected intent",
+          "elements": 376,
+          "fragments": 260,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Light theme",
+          "elements": 376,
+          "fragments": 260,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "LP bounds",
+          "elements": 126,
+          "fragments": 126,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Pool addresses & receipts",
+          "elements": 127,
+          "fragments": 105,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Offline guard",
+          "elements": 60,
+          "fragments": 31,
+          "overflowPx": 0,
+          "clipped": 0
+        }
+      ],
+      "downloads": [
+        {
+          "filename": "poolreplay-validation.json",
+          "sha256": "75ac39050ba60b9caed62db0c4af32d451cd71996bd574624dbfe6a923fa9a28",
+          "bytes": 6018,
+          "sample": "artifacts/reports/thin-depth.json"
+        },
+        {
+          "filename": "poolreplay-validation.md",
+          "sha256": "397e6ee23382e092843096095a7ae6eb6603453b0445385c50a6ca511372a86d",
+          "bytes": 3801,
+          "sample": "artifacts/reports/thin-depth.md"
+        },
+        {
+          "filename": "poolreplay-validation.csv",
+          "sha256": "17a3297d53fcbf98433430ae981744c5c38f64098d12616d2e15f0b1d2459ed5",
+          "bytes": 9842,
+          "sample": "artifacts/reports/thin-depth.csv"
+        },
+        {
+          "filename": "poolreplay-validation.json",
+          "sha256": "ac4541f54e1556aaeb4f9524a06b2cd0328311c8d300e8e22eeee9d6a6ddd151",
+          "bytes": 5858
+        },
+        {
+          "filename": "poolreplay-validation.json",
+          "sha256": "ee7c0f9582018e74429d85adc03392f216b357c48be5e8af4162ea6b1088968e",
+          "bytes": 6003
+        },
+        {
+          "filename": "poolreplay-validation.md",
+          "sha256": "9fe15093f49d140379ac55c9ee960d0d1f2aca46b893bc3ecaee7e95ac7b149f",
+          "bytes": 3786
+        },
+        {
+          "filename": "poolreplay-validation.csv",
+          "sha256": "24379401f8d874ae189cd9013ea24434bbbd0dcbb5162046a672ce26823cbe8f",
+          "bytes": 9827
+        },
+        {
+          "filename": "poolreplay-statements.json",
+          "sha256": "682fb02a8e5f96aeeb258b1c18743eef077e719f3fd43b7a162325aa5c6c45be",
+          "bytes": 964280
+        },
+        {
+          "filename": "poolreplay-statements.csv",
+          "sha256": "e4578a0a14286ed3da94071bce7df91e5ca60d43a657ac4ac041702e222b4d00",
+          "bytes": 1392340
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "scenario": "Base case",
+      "file": "artifacts/screenshots/replay-390x844.png",
+      "sha256": "d261060b0aeefee12be8df7bc1b611607f8446eafd8e05f0ebdea5f73965df7e",
+      "externalRequests": 0,
+      "blockedRoutes": 0,
+      "consoleWarnings": 0,
+      "errors": 0,
+      "checks": [
+        {
+          "name": "Capture · Base case",
+          "elements": 292,
+          "fragments": 199,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Base case",
+          "elements": 292,
+          "fragments": 199,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Report · Base case",
+          "elements": 383,
+          "fragments": 234,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Breakout",
+          "elements": 290,
+          "fragments": 198,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Report · Breakout",
+          "elements": 381,
+          "fragments": 233,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Thin depth",
+          "elements": 290,
+          "fragments": 198,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Report · Thin depth",
+          "elements": 381,
+          "fragments": 233,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Data gap",
+          "elements": 292,
+          "fragments": 200,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Report · Data gap",
+          "elements": 383,
+          "fragments": 235,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Pending parameters",
+          "elements": 294,
+          "fragments": 203,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Pinned reference and applied changes",
+          "elements": 292,
+          "fragments": 200,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Statement menu · json",
+          "elements": 295,
+          "fragments": 201,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Statement menu · csv",
+          "elements": 295,
+          "fragments": 201,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Maximum order budget",
+          "elements": 283,
+          "fragments": 205,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Drawdown inspection",
+          "elements": 294,
+          "fragments": 199,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Expanded controls",
+          "elements": 324,
+          "fragments": 211,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Rejected intent",
+          "elements": 348,
+          "fragments": 259,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Light theme",
+          "elements": 348,
+          "fragments": 259,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "LP bounds",
+          "elements": 127,
+          "fragments": 135,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Pool addresses & receipts",
+          "elements": 128,
+          "fragments": 122,
+          "overflowPx": 0,
+          "clipped": 0
+        },
+        {
+          "name": "Offline guard",
+          "elements": 61,
+          "fragments": 37,
+          "overflowPx": 0,
+          "clipped": 0
+        }
+      ],
+      "downloads": [
+        {
+          "filename": "poolreplay-validation.json",
+          "sha256": "75ac39050ba60b9caed62db0c4af32d451cd71996bd574624dbfe6a923fa9a28",
+          "bytes": 6018,
+          "sample": "artifacts/reports/thin-depth.json"
+        },
+        {
+          "filename": "poolreplay-validation.md",
+          "sha256": "397e6ee23382e092843096095a7ae6eb6603453b0445385c50a6ca511372a86d",
+          "bytes": 3801,
+          "sample": "artifacts/reports/thin-depth.md"
+        },
+        {
+          "filename": "poolreplay-validation.csv",
+          "sha256": "17a3297d53fcbf98433430ae981744c5c38f64098d12616d2e15f0b1d2459ed5",
+          "bytes": 9842,
+          "sample": "artifacts/reports/thin-depth.csv"
+        },
+        {
+          "filename": "poolreplay-validation.json",
+          "sha256": "ac4541f54e1556aaeb4f9524a06b2cd0328311c8d300e8e22eeee9d6a6ddd151",
+          "bytes": 5858
+        },
+        {
+          "filename": "poolreplay-validation.json",
+          "sha256": "ee7c0f9582018e74429d85adc03392f216b357c48be5e8af4162ea6b1088968e",
+          "bytes": 6003
+        },
+        {
+          "filename": "poolreplay-validation.md",
+          "sha256": "9fe15093f49d140379ac55c9ee960d0d1f2aca46b893bc3ecaee7e95ac7b149f",
+          "bytes": 3786
+        },
+        {
+          "filename": "poolreplay-validation.csv",
+          "sha256": "24379401f8d874ae189cd9013ea24434bbbd0dcbb5162046a672ce26823cbe8f",
+          "bytes": 9827
+        },
+        {
+          "filename": "poolreplay-statements.json",
+          "sha256": "682fb02a8e5f96aeeb258b1c18743eef077e719f3fd43b7a162325aa5c6c45be",
+          "bytes": 964280
+        },
+        {
+          "filename": "poolreplay-statements.csv",
+          "sha256": "e4578a0a14286ed3da94071bce7df91e5ca60d43a657ac4ac041702e222b4d00",
+          "bytes": 1392340
+        }
+      ]
+    }
+  ]
+}

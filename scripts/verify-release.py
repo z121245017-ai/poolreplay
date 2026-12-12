@@ -3,7 +3,6 @@ if not __debug__:
     raise RuntimeError("Verification requires Python assertions enabled")
 import argparse
 import base64
-import csv
 import datetime as dt
 import hashlib
 import json
@@ -80,7 +79,7 @@ def validate(archive,write,save,browser=False):
     node=run(["node","--version"],tree,env).strip();assert node.startswith("v24.")
     run(["npm","ci","--offline","--no-audit","--no-fund"],tree,env)
     tests=run(["npm","test"],tree,env);m=re.search(r"Tests\s+(\d+) passed",tests);assert m,tests
-    build=run(["npm","run","build"],tree,env)
+    run(["npm","run","build"],tree,env)
     assert dist_files()==original_dist,"Rebuild changed binary distribution"
     run(["npm","run","verify:data"],tree,env)
     run(["node","core/cli.ts","export","--out",str(job/"statements")],tree,env)

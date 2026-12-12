@@ -1,5 +1,5 @@
 // Real, continuous browser recording. Captions are rasterized on a separate 1920 × 120 surface.
-import { mkdirSync,writeFileSync,copyFileSync } from 'node:fs';
+import { mkdirSync,writeFileSync } from 'node:fs';
 import { resolve,join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { performance } from 'node:perf_hooks';
@@ -37,7 +37,7 @@ try{
     if(i===1){await pg.getByRole('button',{name:'Drawdown',exact:true}).click();const chart=pg.getByRole('slider');const box=await chart.boundingBox();
       for(let k=2;k<9;k++){await pg.mouse.move(box.x+box.width*k/10,box.y+85,{steps:8});await delay(130);}}
     if(i===2){await pg.getByLabel('Order status').selectOption('Blocked');await pg.locator('.order summary').first().click();await pg.locator('.cohort-filter').evaluate(el=>el.scrollIntoView({block:'start'}));}
-    if(i===3){await pg.evaluate(()=>window.scrollTo(0,0));await pg.getByLabel('Strategy',{exact:true}).selectOption('momentum');await pg.getByLabel('Order budget · USD').fill('150');await pg.getByRole('button',{name:'Apply assumptions'}).click();await pg.evaluate(()=>window.scrollTo(0,0));}
+    if(i===3){await pg.evaluate(()=>window.scrollTo(0,0));await pg.getByLabel('Strategy',{exact:true}).selectOption('momentum');await pg.getByLabel('Order budget · USD',{exact:true}).fill('150');await pg.getByRole('button',{name:'Apply assumptions'}).click();await pg.evaluate(()=>window.scrollTo(0,0));}
     if(i===4){await nav('LP lab');await pg.getByLabel('Switch to light theme').click();}
     if(i===5){await pg.getByLabel('Liquidity shape',{exact:true}).selectOption('range');await pg.locator('.venue-row summary').first().click();}
     if(i===6){await nav('Pool ledger');await pg.locator('.pool-row summary').filter({hasText:'Distressed'}).first().click();await pg.locator('.pool-row[open]').evaluate(el=>el.scrollIntoView({block:'center'}));}

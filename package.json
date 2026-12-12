@@ -14,7 +14,9 @@
     "test": "vitest run --maxWorkers=2",
     "cli": "node core/cli.ts",
     "verify:data": "python3 scripts/freeze.py --verify",
-    "qa:browser": "node scripts/browser.mjs"
+    "qa:browser": "node scripts/browser.mjs",
+    "qa:offline": "node scripts/verify-offline.mjs",
+    "check": "tsc --noEmit --noUnusedLocals --noUnusedParameters && node scripts/check.mjs"
   },
   "dependencies": {
     "react": "19.3.1",

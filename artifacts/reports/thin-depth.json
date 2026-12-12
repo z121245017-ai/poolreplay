@@ -1,0 +1,253 @@
+{
+  "summary": {
+    "schema": "poolreplay.validation.v1",
+    "status": "PASS",
+    "source": "frozen",
+    "capturedUTC": "2026-12-02T05:50:56+00:00",
+    "start": "2026-07-05T00:00:00.000Z",
+    "endExclusive": "2026-12-02T00:00:00.000Z",
+    "intervalSeconds": 86400,
+    "intervals": 150,
+    "pools": 9,
+    "candles": 1278,
+    "snapshotSHA256": "a5e236d08303c6aacf406a31dd6d5b45596d917137164dd54322a49d7dcf0928",
+    "expectedSHA256": "a5e236d08303c6aacf406a31dd6d5b45596d917137164dd54322a49d7dcf0928",
+    "attribution": "Data provided by CoinGecko",
+    "attributionUrl": "https://www.coingecko.com/",
+    "onchainUrl": "https://www.geckoterminal.com/"
+  },
+  "params": {
+    "strategy": "dca",
+    "sleeveUsd": 1000,
+    "positionUsd": 100,
+    "feeBps": 30,
+    "impactModel": "xyk",
+    "depthFactor": 0.005,
+    "maxReservePct": 5,
+    "stopPct": 25,
+    "priorityLamports": 10000,
+    "solUsd": 75,
+    "staleBars": 7
+  },
+  "baseline": {
+    "strategy": "dca",
+    "sleeveUsd": 1000,
+    "positionUsd": 100,
+    "feeBps": 30,
+    "impactModel": "xyk",
+    "depthFactor": 0.5,
+    "maxReservePct": 5,
+    "stopPct": 25,
+    "priorityLamports": 10000,
+    "solUsd": 75,
+    "staleBars": 7
+  },
+  "lp": {
+    "capital": 1000,
+    "feeBps": 4,
+    "widthPct": 25,
+    "protocolPct": 0,
+    "mode": "full",
+    "baseMint": "So11111111111111111111111111111111111111112"
+  },
+  "checks": [
+    {
+      "name": "Snapshot SHA-256",
+      "passed": true,
+      "evidence": "Full bundled capture"
+    },
+    {
+      "name": "OHLCV calendar",
+      "passed": true,
+      "evidence": "1278 observations · 72 missing pool intervals"
+    },
+    {
+      "name": "Source receipts",
+      "passed": true,
+      "evidence": "18 SHA-256 references"
+    },
+    {
+      "name": "Cohort sizes",
+      "passed": true,
+      "evidence": "9 pools · 6 survivors"
+    },
+    {
+      "name": "Equity timeline",
+      "passed": true,
+      "evidence": "150 close boundaries per cohort"
+    },
+    {
+      "name": "Order timing & depth",
+      "passed": true,
+      "evidence": "289 intents across both cohorts"
+    },
+    {
+      "name": "Blocked orders",
+      "passed": true,
+      "evidence": "195 rejected · zero-cost rule"
+    },
+    {
+      "name": "Fill accounting",
+      "passed": true,
+      "evidence": "94 fills · price, units, fees & slippage"
+    },
+    {
+      "name": "Ending NAV",
+      "passed": true,
+      "evidence": "Cash + marked inventory"
+    },
+    {
+      "name": "LP fee bounds",
+      "passed": true,
+      "evidence": "3 venues · 0 exclusions"
+    }
+  ],
+  "comparison": [
+    {
+      "field": "Net return",
+      "unit": "%",
+      "deltaUnit": "pp",
+      "applied": -6.159233660887143,
+      "baseline": 0.9574577829275288,
+      "delta": -7.116691443814672
+    },
+    {
+      "field": "Max drawdown",
+      "unit": "%",
+      "deltaUnit": "pp",
+      "applied": 24.191049933839327,
+      "baseline": 32.21189507387615,
+      "delta": -8.020845140036823
+    },
+    {
+      "field": "Slippage",
+      "unit": "USD",
+      "deltaUnit": "USD",
+      "applied": 49.55226090784505,
+      "baseline": 40.29509643918355,
+      "delta": 9.2571644686615
+    },
+    {
+      "field": "Blocked orders",
+      "unit": "count",
+      "deltaUnit": "count",
+      "applied": 125,
+      "baseline": 55,
+      "delta": 70
+    },
+    {
+      "field": "Survivor return",
+      "unit": "%",
+      "deltaUnit": "pp",
+      "applied": -9.23885049133072,
+      "baseline": 1.4361866743912932,
+      "delta": -10.675037165722014
+    },
+    {
+      "field": "Survivorship gap",
+      "unit": "pp",
+      "deltaUnit": "pp",
+      "applied": -3.0796168304435767,
+      "baseline": 0.4787288914637644,
+      "delta": -3.558345721907341
+    },
+    {
+      "field": "Filled orders",
+      "unit": "count",
+      "deltaUnit": "count",
+      "applied": 47,
+      "baseline": 66,
+      "delta": -19
+    },
+    {
+      "field": "DEX fees",
+      "unit": "USD",
+      "deltaUnit": "USD",
+      "applied": 21.08392929119582,
+      "baseline": 36.38713196450455,
+      "delta": -15.303202673308729
+    },
+    {
+      "field": "Network fees",
+      "unit": "USD",
+      "deltaUnit": "USD",
+      "applied": 0.052875000000000026,
+      "baseline": 0.07425000000000004,
+      "delta": -0.021375000000000012
+    },
+    {
+      "field": "Final NAV",
+      "unit": "USD",
+      "deltaUnit": "USD",
+      "applied": 8445.668970520157,
+      "baseline": 9086.171200463477,
+      "delta": -640.5022299433203
+    }
+  ],
+  "coverage": [
+    {
+      "pool": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+      "observed": 150,
+      "missing": 0,
+      "receipts": 2,
+      "distressed": false
+    },
+    {
+      "pool": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+      "observed": 150,
+      "missing": 0,
+      "receipts": 2,
+      "distressed": false
+    },
+    {
+      "pool": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+      "observed": 150,
+      "missing": 0,
+      "receipts": 2,
+      "distressed": false
+    },
+    {
+      "pool": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+      "observed": 150,
+      "missing": 0,
+      "receipts": 2,
+      "distressed": false
+    },
+    {
+      "pool": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+      "observed": 150,
+      "missing": 0,
+      "receipts": 2,
+      "distressed": false
+    },
+    {
+      "pool": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+      "observed": 150,
+      "missing": 0,
+      "receipts": 2,
+      "distressed": false
+    },
+    {
+      "pool": "DywR4cjNLhPy1dV9tBShpCbXoAAq3LN3Wajj9Gw64co9",
+      "observed": 144,
+      "missing": 6,
+      "receipts": 2,
+      "distressed": true
+    },
+    {
+      "pool": "5o4b3z5LETqM8EMspgp9WVpQt7CAx589hVrUFonTWywu",
+      "observed": 134,
+      "missing": 16,
+      "receipts": 2,
+      "distressed": true
+    },
+    {
+      "pool": "3oa7uWWztewyUR27yP6NPVpde1XNuyAgfTBxhxxqPVTx",
+      "observed": 100,
+      "missing": 50,
+      "receipts": 2,
+      "distressed": true
+    }
+  ],
+  "lpIssues": []
+}

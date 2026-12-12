@@ -1,4 +1,5 @@
-export const num=(v:number|null|undefined,d=2)=>v==null?'—':v.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
+export const num=(v:number|null|undefined,d=2)=>v==null?'—':
+  (Math.abs(v)>=1e12 || (v!==0 && Math.abs(v)<.5*10**-d))?v.toExponential(3):v.toLocaleString('en-US',{maximumFractionDigits:d,minimumFractionDigits:d});
 export const pct=(v:number|null|undefined,d=2)=>v==null?'—':num(v*100,d)+'%';
 export const signed=(v:number|null|undefined,d=2)=>v==null?'—':(v>0?'+':'')+num(v,d);
 export const usd=(v:number|null|undefined,d=2)=>v==null?'—':'$'+num(v,d);
